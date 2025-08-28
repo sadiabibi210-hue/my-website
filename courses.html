@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cent Institute - Courses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background-image: url('images/courses-bg.jpg');">
+
+  <nav>
+    <div class="logo">Cent Institute</div>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <section>
+    <h1 style="text-align:center; padding:20px;">Our Courses</h1>
+    <div class="course-grid">
+      
+      <div class="course-card">
+        <img src="images/web.jpg" alt="Web Development">
+        <h2>Web Development</h2>
+        <p>Learn HTML, CSS, JavaScript & more.</p>
+        <a href="enroll.html" class="enroll-btn">Enroll Now</a>
+      </div>
+
+      <div class="course-card">
+        <img src="images/python.png.png" alt="Python Programming">
+        <h2>Python Programming</h2>
+        <p>Master Python with hands-on projects.</p>
+        <a href="enroll.html" class="enroll-btn">Enroll Now</a>
+      </div>
+
+      <div class="course-card">
+        <img src="images/graphic_design.jpg " alt="Graphic Design" height="250
+        ">
+        <h2>Graphic Design</h2>
+        <p>Creative design with Photoshop & Illustrator.</p>
+        <a href="enroll.html" class="enroll-btn">Enroll Now</a>
+      </div>
+
+    </div>
+  </section>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const body = document.body;
+    body.classList.add("fade");
+
+    // When clicking links, fade out before navigation
+    document.querySelectorAll("a").forEach(link => {
+      if (link.hostname === window.location.hostname) {
+        link.addEventListener("click", e => {
+          e.preventDefault();
+          const url = link.href;
+          body.classList.add("fade-out");
+          setTimeout(() => {
+            window.location.href = url;
+          }, 500); // matches CSS transition
+        });
+      }
+    });
+  });
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    document.body.classList.add("fade");
+
+    document.querySelectorAll("a").forEach(link => {
+      if (link.hostname === window.location.hostname) {
+        link.addEventListener("click", e => {
+          e.preventDefault();
+          const url = link.href;
+          document.body.classList.add("fade-out");
+          setTimeout(() => {
+            window.location.href = url;
+          }, 500);
+        });
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

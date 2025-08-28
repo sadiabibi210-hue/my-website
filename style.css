@@ -1,0 +1,194 @@
+/* Global Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: white;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+
+/* Courses Grid */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+}
+
+.course-card {
+  background: rgba(0,0,0,0.7);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+}
+
+.course-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.enroll-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #ffd700;
+  color: black;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.enroll-btn:hover {
+  background: #ffb700;
+
+}/* 🔹 Fade-in effect for whole page */
+body {
+  animation: fadeIn 1s ease-in;
+}
+
+/* 🔹 Navbar link hover transition */
+nav a {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+nav a:hover {
+  color: #ffd700;
+  transform: scale(1.1);
+}
+
+/* 🔹 Hero Section animation */
+.hero h1 {
+  animation: slideDown 1s ease-out;
+}
+.hero p {
+  animation: slideUp 1.2s ease-out;
+}
+
+/* 🔹 Buttons (Enroll Now, Send Message, etc.) */
+button, .btn {
+  transition: background 0.4s ease, transform 0.3s ease;
+}
+button:hover, .btn:hover {
+  background: #ffd700;
+  color: black;
+  transform: translateY(-3px);
+}
+
+/* 🔹 Cards (for Courses) */
+.course-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.course-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.3);
+}
+
+/* 🔹 Footer fade in */
+footer {
+  animation: fadeInUp 1s ease-in-out;
+}
+
+/* ====================
+   Keyframes
+==================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(50px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+/* --- Page Fade Transition --- */
+.fade {
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-out {
+  animation: fadeOut 0.5s ease-in-out forwards;
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+/* --- Slide-in for Hero Section --- */
+.hero h1 {
+  opacity: 0;
+  transform: translateY(-30px);
+  animation: slideDown 1s ease-out forwards 0.3s;
+}
+
+.hero p {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 1s ease-out forwards 0.6s;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Button Hover Effect --- */
+button, a.enroll-btn {
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover, a.enroll-btn:hover {
+  transform: scale(1.1);
+  background: #ffd700;
+  color: black;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}

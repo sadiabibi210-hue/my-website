@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - Cent Institute</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: url('images/about-bg.jpg') no-repeat center center/cover;
+      color: white;
+    }
+    .overlay {
+      background: rgba(0,0,0,0.7);
+      min-height: 100vh;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background: rgba(0,0,0,0.6);
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    .about {
+      padding: 50px;
+      max-width: 900px;
+      margin: auto;
+      animation: fadeIn 2s ease;
+    }
+    h1, h2 {
+      color: #ffd700;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 8px 0;
+    }
+    footer {
+      background: rgba(0,0,0,0.8);
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">Cent Institute</div>
+      <div>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <!-- About Section (PASTE HERE) -->
+    <section class="about">
+      <h1>About Our Institute</h1>
+      <p>
+        Welcome to <strong>Cent Institute</strong>, a modern learning hub dedicated to empowering 
+        students with the knowledge and skills they need to succeed in today’s competitive world. 
+        We believe education is the most powerful tool that can transform lives, and our mission 
+        is to provide high-quality, practical, and affordable learning opportunities to everyone.
+      </p>
+
+      <h2>Our Mission</h2>
+      <p>
+        Our mission is to deliver excellence in education by combining expert instructors, 
+        modern teaching methods, and a supportive learning environment. We aim to nurture 
+        creativity, innovation, and problem-solving skills in all of our students.
+      </p>
+
+      <h2>Why Choose Us?</h2>
+      <ul>
+        <li>✔ Experienced and qualified instructors</li>
+        <li>✔ Modern classrooms and online learning support</li>
+        <li>✔ Practical, hands-on training with real-world projects</li>
+        <li>✔ Affordable courses designed for all learners</li>
+        <li>✔ Supportive community and career guidance</li>
+      </ul>
+
+      <h2>Our Vision</h2>
+      <p>
+        We envision becoming a leading institute recognized for academic excellence, 
+        innovation, and preparing students to become global leaders and professionals. 
+        Our goal is to shape not just successful careers but also responsible citizens 
+        who make a positive impact in society.
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 My Institute. All Rights Reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
